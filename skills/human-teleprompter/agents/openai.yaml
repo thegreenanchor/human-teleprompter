@@ -1,0 +1,4 @@
+interface:
+  display_name: "Human Teleprompter"
+  short_description: "Branded call guides with photos, humor, and a timer"
+  default_prompt: "Use $human-teleprompter to interview me about my brand and build my presentation and iPad speaking guide."

@@ -1,0 +1,17 @@
+{
+  "speaker": "Alex Morgan",
+  "business": "North Star Studio",
+  "title": "Building something useful together",
+  "minutes": 45,
+  "intro": "I help small teams spend less time chasing information and more time doing work they care about.",
+  "icebreaker": "Why did the calendar look so relaxed? It had a date with success.",
+  "brand": {"background":"#10151b","surface":"#1b2530","text":"#f5f7fa","accent":"#78dfcf","font":"system","logo":""},
+  "photos": [],
+  "sections": [
+    {"title":"Hello and a little about me","paragraphs":["Thanks for making time. I’m Alex. I build useful tools for small teams.",{"cue":"Show one approved personal photo. Let them respond before continuing."}],"client_copy":"Useful tools, built with the people who use them."},
+    {"title":"What matters to your team?","paragraphs":["What keeps falling through the cracks?",{"cue":"Stop. Listen. Ask for one recent example."}]},
+    {"title":"Something I can show you","paragraphs":[{"cue":"Show an actual work sample. Label made-up examples clearly."},"What would you change to make this useful for your team?"],"client_copy":"We start with an example and shape it around how your team works."},
+    {"title":"What you get to keep","paragraphs":["Let’s agree on the finished work, what you keep, and how we’ll know it’s working."],"client_copy":"Written expectations and clearly agreed deliverables."},
+    {"title":"The offer and next steps","paragraphs":[{"cue":"Confirm the price and scope before this meeting. Never invent a discount or promise."},"If this feels useful, let’s agree on the first step and who owns it."],"client_copy":"Agree on the work, the price, and the first step together."}
+  ]
+}
