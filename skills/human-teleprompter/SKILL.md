@@ -9,7 +9,7 @@ Help a person have a real conversation while keeping their place. Produce a clie
 
 ## Learn the person before writing
 
-Use their supplied context first. If they want to be interviewed or preferences are missing, read [the branding interview](references/branding-interview.md). Ask in small batches, then summarize the decisions. Do not repeatedly ask questions the materials already answer. If they want to move quickly, state reasonable defaults and build.
+Use their supplied context first. When a phrase, song, metaphor, or personal reference matters to the story, do not assume its meaning. Ask one normal contextual question about what it means to this person. Credit the source accurately, distinguish inspiration from invention, and do not add an undisclosed personal backstory. If they want to be interviewed or preferences are missing, read [the branding interview](references/branding-interview.md). Ask in small batches, then summarize the decisions. Do not repeatedly ask questions the materials already answer. If they want to move quickly, state reasonable defaults and build.
 
 Offer the local [branding workbook](assets/brand-workbook.html) for colors, logo, photos, voice, audience, proof, deliverables, and price. It exports JSON for the builder; its text is a draft brief for the agent to refine, not a finished script. It has no uploads to a server.
 
